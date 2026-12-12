@@ -1,0 +1,44 @@
+# documentos pessoais e da turma (não fazem parte do código)
+ANDAMENTO.md
+Projetos e Seminarios - documento da turma.pdf
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# sobras do onnx2tf (não são modelo)
+modelos/tf_model/schema.fbs
+modelos/tf_model/schema_generated.py
+
+# LaTeX: arquivos auxiliares (os PDFs finais ficam)
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+slides/slides-com-notas.pdf
+
+# arquivo de eventos vazio
+testes/eventos_20261209.csv
+
+# fontes LaTeX e o modelo USPSC (só os PDFs finais vão para o repositório)
+relatorio/*
+!relatorio/relatorio.pdf
+slides/*
+!slides/slides.pdf
+
+# só o necessário no repositório
+detector_queda.py
+testes/eventos_20261207.csv
+modelos/tf_model/*
+!modelos/tf_model/fall_cnn_float_float32.tflite
